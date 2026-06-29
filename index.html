@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Marvel Nexus — Hero Universe Explorer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700;900&family=Rajdhani:wght@300;400;500;600;700&family=Orbitron:wght@400;700;900&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <link rel="stylesheet" href="css/style.css"/>
+</head>
+<body>
+
+  <!-- PARTICLE CANVAS BACKGROUND -->
+  <canvas id="particle-canvas"></canvas>
+
+  <!-- NAV -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-logo">
+      <span class="logo-m">M</span>ARVEL <span class="logo-nexus">NEXUS</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#heroes">Heroes</a></li>
+      <li><a href="#stones">Infinity Stones</a></li>
+      <li><a href="#battle">Battle Sim</a></li>
+    </ul>
+    <div class="nav-glow"></div>
+  </nav>
+
+  <!-- HERO LANDING SECTION -->
+  <section class="landing" id="home">
+    <div class="landing-content">
+      <p class="landing-eyebrow">THE MARVEL CINEMATIC UNIVERSE</p>
+      <h1 class="landing-title">
+        <span class="title-line" id="tl1">HERO</span>
+        <span class="title-line accent" id="tl2">UNIVERSE</span>
+        <span class="title-line" id="tl3">EXPLORER</span>
+      </h1>
+      <p class="landing-sub">Venture into the Nexus. Discover the legends. Witness their power.</p>
+      <a href="#heroes" class="cta-btn">
+        <span>ENTER THE NEXUS</span>
+        <div class="cta-shimmer"></div>
+      </a>
+    </div>
+    <div class="landing-arc-reactor">
+      <div class="arc-ring arc-ring-1"></div>
+      <div class="arc-ring arc-ring-2"></div>
+      <div class="arc-ring arc-ring-3"></div>
+      <div class="arc-core"></div>
+    </div>
+    <div class="scroll-indicator">
+      <div class="scroll-dot"></div>
+      <span>SCROLL</span>
+    </div>
+  </section>
+
+  <!-- HEROES SECTION -->
+  <section class="heroes-section" id="heroes">
+    <div class="section-header">
+      <p class="section-eyebrow">THE AVENGERS</p>
+      <h2 class="section-title">CHOOSE YOUR HERO</h2>
+      <div class="section-divider"></div>
+    </div>
+    <div class="heroes-grid" id="heroes-grid">
+
+      <div class="hero-card" data-hero="ironman">
+        <div class="card-glow"></div>
+        <div class="card-inner">
+          <div class="card-front">
+            <div class="hero-avatar ironman-avatar">
+              <div class="avatar-ring"></div>
+              <div class="hero-icon"><i class="fas fa-bolt"></i></div>
+            </div>
+            <h3 class="hero-name">IRON MAN</h3>
+            <p class="hero-alias">Tony Stark</p>
+            <div class="hero-stat-bars">
+              <div class="stat-row"><span>POWER</span><div class="stat-bar"><div class="stat-fill" style="--w:90%;--c:#e8b800"></div></div></div>
+              <div class="stat-row"><span>INTEL</span><div class="stat-bar"><div class="stat-fill" style="--w:99%;--c:#e8b800"></div></div></div>
+              <div class="stat-row"><span>SPEED</span><div class="stat-bar"><div class="stat-fill" style="--w:80%;--c:#e8b800"></div></div></div>
+            </div>
+            <button class="view-profile-btn">VIEW PROFILE</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-card" data-hero="thor">
+        <div class="card-glow"></div>
+        <div class="card-inner">
+          <div class="card-front">
+            <div class="hero-avatar thor-avatar">
+              <div class="avatar-ring"></div>
+              <div class="hero-icon"><i class="fas fa-cloud-bolt"></i></div>
+            </div>
+            <h3 class="hero-name">THOR</h3>
+            <p class="hero-alias">Son of Odin</p>
+            <div class="hero-stat-bars">
+              <div class="stat-row"><span>POWER</span><div class="stat-bar"><div class="stat-fill" style="--w:97%;--c:#4fc3f7"></div></div></div>
+              <div class="stat-row"><span>INTEL</span><div class="stat-bar"><div class="stat-fill" style="--w:65%;--c:#4fc3f7"></div></div></div>
+              <div class="stat-row"><span>SPEED</span><div class="stat-bar"><div class="stat-fill" style="--w:88%;--c:#4fc3f7"></div></div></div>
+            </div>
+            <button class="view-profile-btn">VIEW PROFILE</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-card" data-hero="spiderman">
+        <div class="card-glow"></div>
+        <div class="card-inner">
+          <div class="card-front">
+            <div class="hero-avatar spiderman-avatar">
+              <div class="avatar-ring"></div>
+              <div class="hero-icon"><i class="fas fa-spider"></i></div>
+            </div>
+            <h3 class="hero-name">SPIDER-MAN</h3>
+            <p class="hero-alias">Peter Parker</p>
+            <div class="hero-stat-bars">
+              <div class="stat-row"><span>POWER</span><div class="stat-bar"><div class="stat-fill" style="--w:75%;--c:#e53935"></div></div></div>
+              <div class="stat-row"><span>INTEL</span><div class="stat-bar"><div class="stat-fill" style="--w:92%;--c:#e53935"></div></div></div>
+              <div class="stat-row"><span>SPEED</span><div class="stat-bar"><div class="stat-fill" style="--w:95%;--c:#e53935"></div></div></div>
+            </div>
+            <button class="view-profile-btn">VIEW PROFILE</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-card" data-hero="blackpanther">
+        <div class="card-glow"></div>
+        <div class="card-inner">
+          <div class="card-front">
+            <div class="hero-avatar blackpanther-avatar">
+              <div class="avatar-ring"></div>
+              <div class="hero-icon"><i class="fas fa-paw"></i></div>
+            </div>
+            <h3 class="hero-name">BLACK PANTHER</h3>
+            <p class="hero-alias">T'Challa</p>
+            <div class="hero-stat-bars">
+              <div class="stat-row"><span>POWER</span><div class="stat-bar"><div class="stat-fill" style="--w:85%;--c:#9c27b0"></div></div></div>
+              <div class="stat-row"><span>INTEL</span><div class="stat-bar"><div class="stat-fill" style="--w:90%;--c:#9c27b0"></div></div></div>
+              <div class="stat-row"><span>SPEED</span><div class="stat-bar"><div class="stat-fill" style="--w:88%;--c:#9c27b0"></div></div></div>
+            </div>
+            <button class="view-profile-btn">VIEW PROFILE</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-card" data-hero="captainamerica">
+        <div class="card-glow"></div>
+        <div class="card-inner">
+          <div class="card-front">
+            <div class="hero-avatar captainamerica-avatar">
+              <div class="avatar-ring"></div>
+              <div class="hero-icon"><i class="fas fa-shield-halved"></i></div>
+            </div>
+            <h3 class="hero-name">CAPTAIN AMERICA</h3>
+            <p class="hero-alias">Steve Rogers</p>
+            <div class="hero-stat-bars">
+              <div class="stat-row"><span>POWER</span><div class="stat-bar"><div class="stat-fill" style="--w:80%;--c:#1565c0"></div></div></div>
+              <div class="stat-row"><span>INTEL</span><div class="stat-bar"><div class="stat-fill" style="--w:78%;--c:#1565c0"></div></div></div>
+              <div class="stat-row"><span>SPEED</span><div class="stat-bar"><div class="stat-fill" style="--w:75%;--c:#1565c0"></div></div></div>
+            </div>
+            <button class="view-profile-btn">VIEW PROFILE</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-card" data-hero="doctorstrange">
+        <div class="card-glow"></div>
+        <div class="card-inner">
+          <div class="card-front">
+            <div class="hero-avatar doctorstrange-avatar">
+              <div class="avatar-ring"></div>
+              <div class="hero-icon"><i class="fas fa-eye"></i></div>
+            </div>
+            <h3 class="hero-name">DR. STRANGE</h3>
+            <p class="hero-alias">Stephen Strange</p>
+            <div class="hero-stat-bars">
+              <div class="stat-row"><span>POWER</span><div class="stat-bar"><div class="stat-fill" style="--w:95%;--c:#ff6f00"></div></div></div>
+              <div class="stat-row"><span>INTEL</span><div class="stat-bar"><div class="stat-fill" style="--w:97%;--c:#ff6f00"></div></div></div>
+              <div class="stat-row"><span>SPEED</span><div class="stat-bar"><div class="stat-fill" style="--w:70%;--c:#ff6f00"></div></div></div>
+            </div>
+            <button class="view-profile-btn">VIEW PROFILE</button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- HERO PROFILE MODAL -->
+  <div class="modal-overlay" id="modal-overlay">
+    <div class="hero-modal" id="hero-modal">
+      <button class="modal-close" id="modal-close"><i class="fas fa-times"></i></button>
+      <div class="modal-bg-glow" id="modal-bg-glow"></div>
+      <div class="modal-left">
+        <div class="modal-avatar" id="modal-avatar">
+          <div class="modal-avatar-ring"></div>
+          <div class="modal-hero-icon" id="modal-icon"></div>
+        </div>
+        <div class="modal-quote" id="modal-quote"></div>
+      </div>
+      <div class="modal-right">
+        <p class="modal-eyebrow" id="modal-eyebrow"></p>
+        <h2 class="modal-name" id="modal-name"></h2>
+        <p class="modal-alias" id="modal-alias"></p>
+        <p class="modal-bio" id="modal-bio"></p>
+        <div class="modal-powers" id="modal-powers"></div>
+        <div class="modal-stats" id="modal-stats"></div>
+        <div class="modal-signature" id="modal-signature"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- INFINITY STONES SECTION -->
+  <section class="stones-section" id="stones">
+    <div class="section-header">
+      <p class="section-eyebrow">THE GAUNTLET</p>
+      <h2 class="section-title">INFINITY STONES</h2>
+      <div class="section-divider"></div>
+      <p class="section-desc">Six singularities. Infinite power. One terrible choice.</p>
+    </div>
+    <div class="stones-grid">
+      <div class="stone" data-stone="space" style="--sc:#3f8ef7">
+        <div class="stone-gem"></div>
+        <div class="stone-pulse"></div>
+        <div class="stone-label">SPACE</div>
+        <div class="stone-tooltip">
+          <h4>Space Stone</h4>
+          <p>Controls all of space. Allows the user to exist in any location simultaneously.</p>
+        </div>
+      </div>
+      <div class="stone" data-stone="mind" style="--sc:#f5e642">
+        <div class="stone-gem"></div>
+        <div class="stone-pulse"></div>
+        <div class="stone-label">MIND</div>
+        <div class="stone-tooltip">
+          <h4>Mind Stone</h4>
+          <p>Grants the user unlimited manipulative and psychic power over the minds of others.</p>
+        </div>
+      </div>
+      <div class="stone" data-stone="reality" style="--sc:#e53935">
+        <div class="stone-gem"></div>
+        <div class="stone-pulse"></div>
+        <div class="stone-label">REALITY</div>
+        <div class="stone-tooltip">
+          <h4>Reality Stone</h4>
+          <p>Alters reality itself. Can fulfill wishes even if they contradict natural laws.</p>
+        </div>
+      </div>
+      <div class="stone" data-stone="power" style="--sc:#9c27b0">
+        <div class="stone-gem"></div>
+        <div class="stone-pulse"></div>
+        <div class="stone-label">POWER</div>
+        <div class="stone-tooltip">
+          <h4>Power Stone</h4>
+          <p>Accesses all power and energy that has ever existed. Amplifies all other stones.</p>
+        </div>
+      </div>
+      <div class="stone" data-stone="time" style="--sc:#43a047">
+        <div class="stone-gem"></div>
+        <div class="stone-pulse"></div>
+        <div class="stone-label">TIME</div>
+        <div class="stone-tooltip">
+          <h4>Time Stone</h4>
+          <p>Can move time forward or backward. View alternate futures. Trap enemies in loops.</p>
+        </div>
+      </div>
+      <div class="stone" data-stone="soul" style="--sc:#ff6f00">
+        <div class="stone-gem"></div>
+        <div class="stone-pulse"></div>
+        <div class="stone-label">SOUL</div>
+        <div class="stone-tooltip">
+          <h4>Soul Stone</h4>
+          <p>The most mysterious stone. Governs over life, death and all spiritual realms.</p>
+        </div>
+      </div>
+    </div>
+    <div class="gauntlet-phrase" id="snap-text">Hover a stone to reveal its power</div>
+  </section>
+
+  <!-- BATTLE SIMULATOR -->
+  <section class="battle-section" id="battle">
+    <div class="section-header">
+      <p class="section-eyebrow">ULTIMATE CLASH</p>
+      <h2 class="section-title">BATTLE SIMULATOR</h2>
+      <div class="section-divider"></div>
+      <p class="section-desc">Choose two heroes. Only one can reign supreme.</p>
+    </div>
+    <div class="battle-arena">
+      <div class="battle-slot" id="slot-a">
+        <p class="slot-label">FIGHTER ONE</p>
+        <div class="slot-display" id="display-a">
+          <div class="slot-icon"><i class="fas fa-question"></i></div>
+          <p>Choose a Hero</p>
+        </div>
+        <select class="hero-select" id="select-a">
+          <option value="">-- Select Hero --</option>
+          <option value="ironman">Iron Man</option>
+          <option value="thor">Thor</option>
+          <option value="spiderman">Spider-Man</option>
+          <option value="blackpanther">Black Panther</option>
+          <option value="captainamerica">Captain America</option>
+          <option value="doctorstrange">Doctor Strange</option>
+        </select>
+      </div>
+
+      <div class="vs-center">
+        <div class="vs-ring">
+          <span class="vs-text">VS</span>
+          <div class="vs-spark vs-spark-1"></div>
+          <div class="vs-spark vs-spark-2"></div>
+          <div class="vs-spark vs-spark-3"></div>
+          <div class="vs-spark vs-spark-4"></div>
+        </div>
+        <button class="battle-btn" id="battle-btn">
+          <span>INITIATE BATTLE</span>
+          <div class="btn-shimmer"></div>
+        </button>
+      </div>
+
+      <div class="battle-slot" id="slot-b">
+        <p class="slot-label">FIGHTER TWO</p>
+        <div class="slot-display" id="display-b">
+          <div class="slot-icon"><i class="fas fa-question"></i></div>
+          <p>Choose a Hero</p>
+        </div>
+        <select class="hero-select" id="select-b">
+          <option value="">-- Select Hero --</option>
+          <option value="ironman">Iron Man</option>
+          <option value="thor">Thor</option>
+          <option value="spiderman">Spider-Man</option>
+          <option value="blackpanther">Black Panther</option>
+          <option value="captainamerica">Captain America</option>
+          <option value="doctorstrange">Doctor Strange</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="battle-result" id="battle-result">
+      <div class="result-inner" id="result-inner">
+        <div class="result-lightning"></div>
+        <p class="result-label">WINNER</p>
+        <h3 class="result-name" id="result-name"></h3>
+        <p class="result-reason" id="result-reason"></p>
+        <button class="reset-btn" id="reset-btn">FIGHT AGAIN</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-glow"></div>
+    <div class="footer-logo">
+      <span class="logo-m">M</span>ARVEL <span class="logo-nexus">NEXUS</span>
+    </div>
+    <p class="footer-tagline">Assembled by the will of the Nexus. Powered by heroism.</p>
+    <div class="footer-links">
+      <a href="#home">Home</a>
+      <a href="#heroes">Heroes</a>
+      <a href="#stones">Infinity Stones</a>
+      <a href="#battle">Battle Sim</a>
+    </div>
+    <p class="footer-credit">Built by <strong>NK</strong> · Marvel Nexus © 2025 · Fan project, not affiliated with Marvel Studios</p>
+  </footer>
+
+  <!-- SCRIPTS -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="js/heroes-data.js"></script>
+  <script src="js/particles.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/battle.js"></script>
+</body>
+</html>
